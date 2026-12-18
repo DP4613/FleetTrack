@@ -58,3 +58,26 @@ List routes accept `page` (default `1`), `limit` (default `20`, maximum `100`), 
 - Trip overlap checks and vehicle/driver history deletion guards use check-then-write operations and are not concurrency-safe.
 
 The responsive client includes administrator sign-in, create/read/update/delete screens for vehicles, drivers, trips, and maintenance, plus live dashboard summaries and filtered reports.
+
+
+
+
+## Application Screenshots
+
+### Screenshot 1
+![FleetTrack Screenshot 1](<Screenshot 2026-12-18 162048.png>)
+
+### Screenshot 2
+![FleetTrack Screenshot 2](<Screenshot 2026-12-18 162149.png>)
+
+### Screenshot 3
+![FleetTrack Screenshot 3](<Screenshot 2026-12-18 162207.png>)
+
+### Screenshot 4
+![FleetTrack Screenshot 4](<Screenshot 2026-12-18 162311.png>)
+
+### Screenshot 5
+![FleetTrack Screenshot 5](<Screenshot 2026-12-18 162331.png>)
+
+### Screenshot 6
+![FleetTrack Screenshot 6](<Screenshot 2026-12-18 162343.png>)
