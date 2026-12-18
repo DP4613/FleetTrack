@@ -73,19 +73,19 @@ The responsive client includes administrator sign-in, create/read/update/delete 
 
 ### Vehicles Page - Screenshot 3
 <img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/1fa588f4-871c-46c6-a81b-71b2833e2610" />
->)
+
 
 ### Drivers - Screenshot 4
 <img width="1910" height="937" alt="Screenshot 2026-12-18 162311" src="https://github.com/user-attachments/assets/95d54c00-1b86-4390-b907-775ab1ef9677" />
->)
+
 
 ### Trips Page - Screenshot 5
 <img width="1887" height="877" alt="Screenshot 2026-12-18 162321" src="https://github.com/user-attachments/assets/47fbd7ac-935d-44a6-9542-9c4a19c1caa8" />
->)
+
 
 ### Maintainance Page - Screenshot 6
 <img width="1886" height="866" alt="Screenshot 2026-12-18 162331" src="https://github.com/user-attachments/assets/272e8965-63cd-46e5-ab88-e6f2550fd05f" />
->)
+
 
 
 
