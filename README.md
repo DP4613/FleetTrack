@@ -64,27 +64,27 @@ The responsive client includes administrator sign-in, create/read/update/delete 
 
 ## Application Screenshots
 
-### Screenshot 1
+### Sign In Page - Screenshot 1
 <img width="1840" height="952" alt="Screenshot 2026-12-18 162048" src="https://github.com/user-attachments/assets/736051d7-7543-4fc3-9095-3e88d9c3c7c2" />
 
 
-### Screenshot 2
-![FleetTrack Screenshot 2](<<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/bfcfc736-a684-40b0-97eb-5084779916af" />
+### Dashboard - Screenshot 2
+<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/bfcfc736-a684-40b0-97eb-5084779916af" />
 
-### Screenshot 3
-![FleetTrack Screenshot 3](<<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/1fa588f4-871c-46c6-a81b-71b2833e2610" />
+### Vehicles Page - Screenshot 3
+<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/1fa588f4-871c-46c6-a81b-71b2833e2610" />
 >)
 
-### Screenshot 4
-![FleetTrack Screenshot 4](<<img width="1910" height="937" alt="Screenshot 2026-12-18 162311" src="https://github.com/user-attachments/assets/95d54c00-1b86-4390-b907-775ab1ef9677" />
+### Drivers - Screenshot 4
+<img width="1910" height="937" alt="Screenshot 2026-12-18 162311" src="https://github.com/user-attachments/assets/95d54c00-1b86-4390-b907-775ab1ef9677" />
 >)
 
-### Screenshot 5
-![FleetTrack Screenshot 5](<<img width="1887" height="877" alt="Screenshot 2026-12-18 162321" src="https://github.com/user-attachments/assets/47fbd7ac-935d-44a6-9542-9c4a19c1caa8" />
+### Trips Page - Screenshot 5
+<img width="1887" height="877" alt="Screenshot 2026-12-18 162321" src="https://github.com/user-attachments/assets/47fbd7ac-935d-44a6-9542-9c4a19c1caa8" />
 >)
 
-### Screenshot 6
-![FleetTrack Screenshot 6](<<img width="1886" height="866" alt="Screenshot 2026-12-18 162331" src="https://github.com/user-attachments/assets/272e8965-63cd-46e5-ab88-e6f2550fd05f" />
+### Maintainance Page - Screenshot 6
+<img width="1886" height="866" alt="Screenshot 2026-12-18 162331" src="https://github.com/user-attachments/assets/272e8965-63cd-46e5-ab88-e6f2550fd05f" />
 >)
 
 
@@ -221,8 +221,15 @@ I personally checked and tested the code to understand how the application works
 **Project Name:** FleetTrack – Fleet Management System
 
 **Developer:** Dnyaneshwar Palave
+### Screenshot 1 Code0 Use -
 <img width="1913" height="1016" alt="Screenshot 2026-12-18 004108" src="https://github.com/user-attachments/assets/9b899cf2-1b68-4cba-afe6-c4ac2fbbef52" />
+
+### Screenshot 2 Code0 Use -
 <img width="1862" height="1022" alt="Screenshot 2026-12-18 003829" src="https://github.com/user-attachments/assets/b81784ba-72f5-41ae-abbf-26b8aa24eb18" />
+
+### Screenshot 3 Code0 Use -
 <img width="1917" height="1010" alt="Screenshot 2026-12-18 001442" src="https://github.com/user-attachments/assets/e59cf781-156f-4c93-b145-9152746d2b9e" />
+
+### Screenshot 4 Code0 Use -
 <img width="1913" height="1016" alt="Screenshot 2026-12-18 004108" src="https://github.com/user-attachments/assets/d18850de-9ed6-42ff-82fc-5a37eb23d610" />
 
