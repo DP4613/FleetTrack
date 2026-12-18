@@ -65,19 +65,164 @@ The responsive client includes administrator sign-in, create/read/update/delete 
 ## Application Screenshots
 
 ### Screenshot 1
-![FleetTrack Screenshot 1](<Screenshot 2026-12-18 162048.png>)
+![FleetTrack Screenshot 1](<<img width="1840" height="952" alt="Screenshot 2026-12-18 162048" src="https://github.com/user-attachments/assets/736051d7-7543-4fc3-9095-3e88d9c3c7c2" />
+>)
 
 ### Screenshot 2
-![FleetTrack Screenshot 2](<Screenshot 2026-12-18 162149.png>)
+![FleetTrack Screenshot 2](<<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/bfcfc736-a684-40b0-97eb-5084779916af" />
 
 ### Screenshot 3
-![FleetTrack Screenshot 3](<Screenshot 2026-12-18 162207.png>)
+![FleetTrack Screenshot 3](<<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/1fa588f4-871c-46c6-a81b-71b2833e2610" />
+>)
 
 ### Screenshot 4
-![FleetTrack Screenshot 4](<Screenshot 2026-12-18 162311.png>)
+![FleetTrack Screenshot 4](<<img width="1910" height="937" alt="Screenshot 2026-12-18 162311" src="https://github.com/user-attachments/assets/95d54c00-1b86-4390-b907-775ab1ef9677" />
+>)
 
 ### Screenshot 5
-![FleetTrack Screenshot 5](<Screenshot 2026-12-18 162331.png>)
+![FleetTrack Screenshot 5](<<img width="1887" height="877" alt="Screenshot 2026-12-18 162321" src="https://github.com/user-attachments/assets/47fbd7ac-935d-44a6-9542-9c4a19c1caa8" />
+>)
 
 ### Screenshot 6
-![FleetTrack Screenshot 6](<Screenshot 2026-12-18 162343.png>)
+![FleetTrack Screenshot 6](<<img width="1886" height="866" alt="Screenshot 2026-12-18 162331" src="https://github.com/user-attachments/assets/272e8965-63cd-46e5-ab88-e6f2550fd05f" />
+>)
+
+
+
+
+
+# AI Development Experience – Code0
+
+During the development of my FleetTrack project, I used the Code0 VS Code Extension to help me write code, understand the project and fix errors.
+
+Code0 helped me with frontend development, backend development, MongoDB connection and debugging.
+
+I did not simply copy the code suggested by Code0. I checked the code, ran the application and tested the features myself.
+
+## 1. Understanding the Project Structure
+
+**What I wanted to do:**
+
+I wanted to understand how to organize my MERN Stack project.
+
+**How Code0 helped me:**
+- Helped me understand the React frontend.
+- Explained the Node.js and Express backend.
+- Suggested how to organize project files and folders.
+
+**What I checked myself:**
+- Checked all project folders and files.
+- Understood how frontend and backend work together.
+- Ran the application.
+
+**Final Result:**
+
+I created a separate structure for frontend, backend and database operations.
+
+## 2. Frontend Development Using React
+
+**What I wanted to do:**
+
+I wanted to create a simple and user-friendly FleetTrack dashboard.
+
+**How Code0 helped me:**
+- Helped me create React components.
+- Suggested ways to design dashboard pages.
+- Helped with navigation and frontend functionality.
+- Suggested ways to connect the frontend with backend APIs.
+
+**What I checked myself:**
+- Opened the application in the browser.
+- Checked different pages.
+- Tested buttons, forms and navigation.
+
+**Final Result:**
+
+I developed the frontend of FleetTrack using React.js.
+
+## 3. Backend Development Using Node.js and Express.js
+
+**What I wanted to do:**
+
+I wanted to create backend APIs to manage fleet information.
+
+**How Code0 helped me:**
+- Helped me understand Express.js routes.
+- Suggested ways to create API endpoints.
+- Helped organize backend code.
+- Suggested ways to handle errors.
+
+**What I checked myself:**
+- Started the backend server.
+- Tested API requests.
+- Checked API responses.
+- Verified that the frontend could communicate with the backend.
+
+**Final Result:**
+
+I developed backend functionality using Node.js and Express.js.
+
+## 4. MongoDB Database Connection
+
+**What I wanted to do:**
+
+I wanted to connect MongoDB with my FleetTrack application.
+
+**How Code0 helped me:**
+- Helped me understand MongoDB configuration.
+- Assisted with database connection issues.
+- Explained database operations.
+- Suggested ways to store and retrieve data.
+
+**What I checked myself:**
+- Checked the MongoDB connection.
+- Verified database operations.
+- Added and retrieved application data.
+- Checked whether the data was saved correctly.
+
+**Final Result:**
+
+I successfully connected MongoDB with the backend and used it to store application data.
+
+## 5. Debugging and Testing
+
+**What I wanted to do:**
+
+I wanted to find and fix errors in my application.
+
+**How Code0 helped me:**
+- Helped me understand error messages.
+- Suggested possible solutions.
+- Assisted with frontend and backend debugging.
+- Suggested improvements to the code.
+
+**What I checked myself:**
+- Ran the application again after fixing errors.
+- Tested important features.
+- Checked database connectivity.
+- Verified that the application was working correctly.
+
+**Final Result:**
+
+I fixed the issues identified during development and improved the working of my application.
+
+## Conclusion
+
+Code0 helped me during different stages of my FleetTrack project.
+
+It made it easier for me to understand the code, develop features and solve errors.
+
+I also learned how MongoDB, Express.js, React.js and Node.js work together in a full-stack application.
+
+I personally checked and tested the code to understand how the application works.
+
+**Development Tool:** Code0 VS Code Extension
+
+**Project Name:** FleetTrack – Fleet Management System
+
+**Developer:** Dnyaneshwar Palave
+<img width="1913" height="1016" alt="Screenshot 2026-12-18 004108" src="https://github.com/user-attachments/assets/9b899cf2-1b68-4cba-afe6-c4ac2fbbef52" />
+<img width="1862" height="1022" alt="Screenshot 2026-12-18 003829" src="https://github.com/user-attachments/assets/b81784ba-72f5-41ae-abbf-26b8aa24eb18" />
+<img width="1917" height="1010" alt="Screenshot 2026-12-18 001442" src="https://github.com/user-attachments/assets/e59cf781-156f-4c93-b145-9152746d2b9e" />
+<img width="1913" height="1016" alt="Screenshot 2026-12-18 004108" src="https://github.com/user-attachments/assets/d18850de-9ed6-42ff-82fc-5a37eb23d610" />
+
