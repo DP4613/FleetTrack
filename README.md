@@ -65,8 +65,8 @@ The responsive client includes administrator sign-in, create/read/update/delete 
 ## Application Screenshots
 
 ### Screenshot 1
-![FleetTrack Screenshot 1](<<img width="1840" height="952" alt="Screenshot 2026-12-18 162048" src="https://github.com/user-attachments/assets/736051d7-7543-4fc3-9095-3e88d9c3c7c2" />
->)
+<img width="1840" height="952" alt="Screenshot 2026-12-18 162048" src="https://github.com/user-attachments/assets/736051d7-7543-4fc3-9095-3e88d9c3c7c2" />
+
 
 ### Screenshot 2
 ![FleetTrack Screenshot 2](<<img width="1891" height="860" alt="Screenshot 2026-12-18 162207" src="https://github.com/user-attachments/assets/bfcfc736-a684-40b0-97eb-5084779916af" />
